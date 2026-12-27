@@ -1,48 +1,32 @@
 <img src="logo.svg" alt="LKT" width="300">
 
-# LKT Launcher
+# LKT Launcher, le mode d'emploi facile
 
-**English** · [Français](README.fr.md)
+**Français** · [English](README.en.md)
 
-The launcher for LANekdote's LAN parties. You download one tiny program, and all games come over the local network, straight from the other PCs.
+Le launcher installe tous les jeux de la LAN à ta place. Tu n'as rien à chercher et rien à régler.
 
-### [Download LKT.exe](../../releases/download/launcher/LKT.exe) (59 KB, Windows 10 and 11)
+## Ce que tu fais
 
-## At the party
+1. **Branche ton PC** au réseau de la LAN.
+2. **Télécharge** [LKT.exe](../../releases/download/launcher/LKT.exe). C'est minuscule.
+3. **Double-clique** sur `LKT.exe`.
+4. Windows affiche « Windows a protégé votre ordinateur » ? C'est normal. Clique sur **Informations complémentaires**, puis sur **Exécuter quand même**.
+5. **Écris ton pseudo.**
+6. Clique sur le gros bouton orange **Join LANekdote**.
+7. Windows demande une autorisation ? Clique sur **Oui**.
 
-1. Connect your PC to the network and start `LKT.exe`. It finds the party by itself.
-2. Type your nickname and press **Join**. If Windows asks about the firewall, press **Yes**.
+C'est fini. Les jeux s'installent tout seuls, l'un après l'autre. Pour jouer, clique sur un jeu, puis sur **Play**.
 
-That is all. The games install one after the other and update themselves.
+## Ça ne marche pas ?
 
-- **Nothing comes from the internet.** `LKT.exe` copies everything from the PCs at the party. Without a party it waits, so you can download it beforehand.
-- **"Windows protected your PC":** the program is not signed. Press *More info*, then *Run anyway*.
-- **Nothing happens?** Ask Seb for the server's address and type it in the box.
-- **Not there in person?** Join through a VPN that works like a local network. If the party does not show up, type the server's address on the VPN.
+- **Il cherche et ne trouve rien.** Tu n'es pas sur le réseau de la LAN, ou le serveur est éteint. Vérifie ton câble, puis demande l'adresse du serveur à Seb et écris-la dans la case.
+- **Tu es chez toi.** Le launcher prend tout sur les PC de la LAN, jamais sur internet. Il faut donc être sur place, ou connecté par VPN.
+- **Tu as cliqué sur Non pour le pare-feu.** Ferme le launcher et relance-le. Il redemande.
+- **Un jeu n'est pas encore là.** Clique sur **Downloads** pour voir où il en est.
 
-## For admins
+## Les mises à jour
 
-1. Put [LKT-Server.exe](../../releases/download/launcher/LKT-Server.exe) and [LKT-Launcher.exe](../../releases/download/launcher/LKT-Launcher.exe) in one folder, on a PC that stays on.
-2. Start `LKT-Server.exe`. Its window shows the admin code.
-3. In your launcher, open *Settings* and type the code.
+Tu n'as rien à faire. Le launcher et les jeux se mettent à jour tout seuls.
 
-The server gets new games and new versions from here, once for everyone. To look right away, press **Check for new games**.
-
-Do this once at home, on a good connection. After that the party hardly needs the internet.
-
-## Add your game
-
-1. Make a **public** GitHub repository for your game. The source code can stay somewhere else.
-2. Prepare the `.zip` with the [guide](ADDING-GAMES.md). It is written for AIs, so give it to yours.
-3. In your repository, make a release and put the `.zip` in it. Only one `.zip` per release.
-4. Open [the list of games](https://github.com/cyril-blanco/lkt-launcher/edit/main/games.txt), add a line with the address of your repository, and press *Commit changes*, *Propose changes*, then *Create pull request*.
-
-As soon as your request is accepted, everyone gets your game.
-
-**To update it,** publish a new release in your repository. You do not have to ask again. The server finds it within half an hour.
-
-### Accepting a game
-
-GitHub tells the owner of this page about the request. Open it, look at the repository, then press *Merge pull request*. Accepting a game also accepts its later versions. To stop a game's updates, delete its line.
-
-[Licences](LICENCES.txt)
+Pour les admins, ou pour ajouter ton jeu, la suite est [en anglais](README.en.md#for-admins).
