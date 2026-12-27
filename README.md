@@ -4,7 +4,7 @@
 
 Le launcher des LAN de LANekdote. Un tout petit programme à télécharger, et tous les jeux arrivent par le réseau local, directement depuis les PC des autres.
 
-### [Télécharger LKT.exe](../../releases/download/launcher/LKT.exe) (59 Ko, Windows 10 et 11)
+### [Télécharger LKT.exe](../../releases/download/launcher/LKT.exe) (65 Ko, Windows 10 et 11)
 
 ## À la LAN
 
@@ -13,15 +13,20 @@ Le launcher des LAN de LANekdote. Un tout petit programme à télécharger, et t
 
 C'est tout. Les jeux s'installent les uns après les autres et se mettent à jour tout seuls.
 
-- **À la maison,** `LKT.exe` attend la LAN et ne fait rien d'autre. Tu peux le télécharger à l'avance.
 - **« Windows a protégé votre ordinateur » :** le programme n'est pas signé. Clique sur *Informations complémentaires*, puis *Exécuter quand même*.
 - **Rien ne se passe ?** Demande à un admin l'adresse du serveur et écris-la dans la case.
+
+## À la maison
+
+Pas de LAN autour de toi ? Lance `LKT.exe`, attends quelques secondes et clique sur **Not at the party? Get it from the internet**. Écris ton pseudo, puis clique sur **Get the games from the internet**. Les jeux s'installent tout seuls.
+
+Quand tu arrives à la LAN, clique sur **Join** en haut. Tes jeux restent installés.
 
 ## Pour les admins
 
 1. Mets [LKT-Server.exe](../../releases/download/launcher/LKT-Server.exe) et [LKT-Launcher.exe](../../releases/download/launcher/LKT-Launcher.exe) dans un même dossier, sur un PC qui reste allumé.
 2. Lance `LKT-Server.exe`. Sa fenêtre affiche le code admin.
-3. Dans ton launcher, ouvre *Settings*, écris le code, puis l'adresse de cette page comme *GitHub repository*.
+3. Dans ton launcher, ouvre *Settings* et écris le code.
 
 Le serveur prend ici les nouveaux jeux et les nouvelles versions, une seule fois pour tout le monde. Pour chercher tout de suite : **Check for new games**.
 
