@@ -6,7 +6,7 @@
 
 The launcher for LANekdote's LAN parties. You download one tiny program, and all games come over the local network, straight from the other PCs.
 
-### [Download LKT.exe](../../releases/download/launcher/LKT.exe) (65 KB, Windows 10 and 11)
+### [Download LKT.exe](../../releases/download/launcher/LKT.exe) (59 KB, Windows 10 and 11)
 
 ## At the party
 
