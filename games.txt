@@ -1,4 +1,4 @@
-# Les jeux acceptés pour la LAN : une ligne par jeu, avec l'adresse de son dépôt GitHub.
-# Exemple :
-# https://github.com/ton-compte/ton-jeu   # Mon jeu, par Moi
+# The games accepted for the party: one line per game, with the address of its GitHub repository.
+# Example:
+# https://github.com/your-account/your-game   # My game, by me
 

@@ -2,49 +2,47 @@
 
 # LKT Launcher
 
-Le launcher des LAN de LANekdote. Un tout petit programme à télécharger, et tous les jeux arrivent par le réseau local, directement depuis les PC des autres.
+**English** · [Français](README.fr.md)
 
-### [Télécharger LKT.exe](../../releases/download/launcher/LKT.exe) (65 Ko, Windows 10 et 11)
+The launcher for LANekdote's LAN parties. You download one tiny program, and all games come over the local network, straight from the other PCs.
 
-## À la LAN
+### [Download LKT.exe](../../releases/download/launcher/LKT.exe) (65 KB, Windows 10 and 11)
 
-1. Branche ton PC au réseau et lance `LKT.exe`. Il trouve la LAN tout seul.
-2. Écris ton pseudo et clique sur **Join**. Si Windows pose une question sur le pare-feu, réponds **Oui**.
+## At the party
 
-C'est tout. Les jeux s'installent les uns après les autres et se mettent à jour tout seuls.
+1. Connect your PC to the network and start `LKT.exe`. It finds the party by itself.
+2. Type your nickname and press **Join**. If Windows asks about the firewall, press **Yes**.
 
-- **« Windows a protégé votre ordinateur » :** le programme n'est pas signé. Clique sur *Informations complémentaires*, puis *Exécuter quand même*.
-- **Rien ne se passe ?** Demande à un admin l'adresse du serveur et écris-la dans la case.
+That is all. The games install one after the other and update themselves.
 
-## À la maison
+- **Nothing comes from the internet.** `LKT.exe` copies everything from the PCs at the party. Without a party it waits, so you can download it beforehand.
+- **"Windows protected your PC":** the program is not signed. Press *More info*, then *Run anyway*.
+- **Nothing happens?** Ask Seb for the server's address and type it in the box.
+- **Not there in person?** Join through a VPN that works like a local network. If the party does not show up, type the server's address on the VPN.
 
-Pas de LAN autour de toi ? Lance `LKT.exe`, attends quelques secondes et clique sur **Not at the party? Get it from the internet**. Écris ton pseudo, puis clique sur **Get the games from the internet**. Les jeux s'installent tout seuls.
+## For admins
 
-Quand tu arrives à la LAN, clique sur **Join** en haut. Tes jeux restent installés.
+1. Put [LKT-Server.exe](../../releases/download/launcher/LKT-Server.exe) and [LKT-Launcher.exe](../../releases/download/launcher/LKT-Launcher.exe) in one folder, on a PC that stays on.
+2. Start `LKT-Server.exe`. Its window shows the admin code.
+3. In your launcher, open *Settings* and type the code.
 
-## Pour les admins
+The server gets new games and new versions from here, once for everyone. To look right away, press **Check for new games**.
 
-1. Mets [LKT-Server.exe](../../releases/download/launcher/LKT-Server.exe) et [LKT-Launcher.exe](../../releases/download/launcher/LKT-Launcher.exe) dans un même dossier, sur un PC qui reste allumé.
-2. Lance `LKT-Server.exe`. Sa fenêtre affiche le code admin.
-3. Dans ton launcher, ouvre *Settings* et écris le code.
+Do this once at home, on a good connection. After that the party hardly needs the internet.
 
-Le serveur prend ici les nouveaux jeux et les nouvelles versions, une seule fois pour tout le monde. Pour chercher tout de suite : **Check for new games**.
+## Add your game
 
-Fais-le une fois à la maison, avec une bonne connexion. Ensuite, la LAN n'a presque plus besoin d'internet.
+1. Make a **public** GitHub repository for your game. The source code can stay somewhere else.
+2. Prepare the `.zip` with the [guide](ADDING-GAMES.md). It is written for AIs, so give it to yours.
+3. In your repository, make a release and put the `.zip` in it. Only one `.zip` per release.
+4. Open [the list of games](https://github.com/cyril-blanco/lkt-launcher/edit/main/games.txt), add a line with the address of your repository, and press *Commit changes*, *Propose changes*, then *Create pull request*.
 
-## Ajouter ton jeu
+As soon as your request is accepted, everyone gets your game.
 
-1. Crée un dépôt **public** sur GitHub pour ton jeu. Le code peut rester ailleurs.
-2. Prépare le `.zip` avec le [guide](ADDING-GAMES.md). Il est écrit pour les IA : donne-le à la tienne.
-3. Dans ton dépôt, crée une *release* et mets le `.zip` dedans. Un seul `.zip` par release.
-4. Ouvre [la liste des jeux](https://github.com/cyril-blanco/lkt-launcher/edit/main/games.txt), ajoute une ligne avec l'adresse de ton dépôt et clique sur *Commit changes*, *Propose changes*, puis *Create pull request*.
+**To update it,** publish a new release in your repository. You do not have to ask again. The server finds it within half an hour.
 
-Dès que ta demande est acceptée, tout le monde reçoit ton jeu.
+### Accepting a game
 
-**Pour le mettre à jour,** publie une nouvelle release dans ton dépôt. Tu n'as rien à demander : le launcher la trouve en une demi-heure au plus.
-
-### Accepter un jeu
-
-GitHub prévient le propriétaire de cette page. Il ouvre la demande, regarde le dépôt, puis clique sur *Merge pull request*. Accepter un jeu, c'est aussi accepter ses futures versions. Pour arrêter les mises à jour d'un jeu, il suffit d'effacer sa ligne.
+GitHub tells the owner of this page about the request. Open it, look at the repository, then press *Merge pull request*. Accepting a game also accepts its later versions. To stop a game's updates, delete its line.
 
 [Licences](LICENCES.txt)
