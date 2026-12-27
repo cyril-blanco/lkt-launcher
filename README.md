@@ -32,8 +32,19 @@ Le serveur prend ici les nouveaux jeux et les nouvelles versions, une seule fois
 
 Fais-le une fois à la maison, avec une bonne connexion. Ensuite, la LAN n'a presque plus besoin d'internet.
 
-## Les jeux
+## Ajouter ton jeu
 
-Chaque jeu est un `.zip` prêt à jouer dans les [releases](../../releases). Pas besoin de les télécharger à la main.
+1. Crée un dépôt **public** sur GitHub pour ton jeu. Le code peut rester ailleurs.
+2. Prépare le `.zip` avec le [guide](ADDING-GAMES.md). Il est écrit pour les IA : donne-le à la tienne.
+3. Dans ton dépôt, crée une *release* et mets le `.zip` dedans. Un seul `.zip` par release.
+4. Ouvre [la liste des jeux](https://github.com/cyril-blanco/lkt-launcher/edit/main/games.txt), ajoute une ligne avec l'adresse de ton dépôt et clique sur *Commit changes*, *Propose changes*, puis *Create pull request*.
+
+Dès que ta demande est acceptée, tout le monde reçoit ton jeu.
+
+**Pour le mettre à jour,** publie une nouvelle release dans ton dépôt. Tu n'as rien à demander : le launcher la trouve en une demi-heure au plus.
+
+### Accepter un jeu
+
+GitHub prévient le propriétaire de cette page. Il ouvre la demande, regarde le dépôt, puis clique sur *Merge pull request*. Accepter un jeu, c'est aussi accepter ses futures versions. Pour arrêter les mises à jour d'un jeu, il suffit d'effacer sa ligne.
 
 [Licences](LICENCES.txt)
