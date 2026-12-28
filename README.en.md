@@ -4,7 +4,7 @@
 
 [Français](README.md) · **English**
 
-The launcher for LANekdote's LAN parties. You download one tiny program, and all games come over the local network, straight from the other PCs.
+The launcher installs all your games for the LAN party. You have nothing to do and nothing to set up.
 
 ### [Download LKT.exe](../../releases/download/launcher/LKT.exe) (59 KB, Windows 10 and 11)
 
@@ -17,8 +17,8 @@ That is all. The games install one after the other and update themselves.
 
 - **Nothing comes from the internet.** `LKT.exe` copies everything from the PCs at the party. Without a party it waits, so you can download it beforehand.
 - **"Windows protected your PC":** the program is not signed. Press *More info*, then *Run anyway*.
-- **Nothing happens?** Ask Seb for the server's address and type it in the box.
-- **Not there in person?** Join through a VPN that works like a local network. If the party does not show up, type the server's address on the VPN.
+- **Nothing happens?** Type the server's address in the box. You don't know it? Ask Seb.
+- **Not there in person?** Join through a VPN that works like a local network. If the party does not show up, type the server's address on the VPN. For the VPN, ask Seb.
 
 ## For admins
 
